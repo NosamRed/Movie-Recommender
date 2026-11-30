@@ -183,7 +183,7 @@ Provide your connection string through the `MONGODB_URI` variable in the script.
 
 ## Author
 
-**[Your Name]** ([@NosamRed](https://github.com/NosamRed)) — project for [course name].
+Mason Lyons ([@NosamRed](https://github.com/NosamRed)) — Capstone Project.
 
 ## License
 
